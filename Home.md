@@ -7,7 +7,7 @@
 
 ### Requirements:
 * Images produced need to be in a Wikimedia compatible file format e.g .jpg
-Can you elaborate or point me to a resource indicating exactly which file formats are compatible?
+
 * Name of the original document should be included either in the filename of the new images or each document has its own directory. This is needed as a link back to the source document in Wikimedia Commons, the document could either be linked back to UNESDOC or Wikimedia Commons.
 
 ### Questions:
