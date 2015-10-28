@@ -6,7 +6,7 @@
 * Files are used on Wikimedia projects including Wikipedia
 
 ### Requirements:
-* A spreadsheet with: names of the files extracted, the names of original document, the date of publication, a description of the original document and the url of the original document.
+* A spreadsheet with: names of the files extracted, the names of original document, the date of publication, a description of the original document and the url of the original document. Document description, date of publication and source URL can be hacked together using a spreadsheet supplied by UNESCO if difficult to get from metadata.
 
 * Images produced need to be in a Wikimedia compatible file format e.g .jpg
 
