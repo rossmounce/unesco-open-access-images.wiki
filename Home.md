@@ -6,6 +6,8 @@
 * Files are used on Wikimedia projects including Wikipedia
 
 ### Requirements:
+* A spreadsheet with: names of the files extracted, the names of original document, the date of publication, a description of the original document and the url of the original document.
+
 * Images produced need to be in a Wikimedia compatible file format e.g .jpg
 
 * Name of the original document should be included either in the filename of the new images or each document has its own directory. This is needed as a link back to the source document in Wikimedia Commons, the document could either be linked back to UNESDOC or Wikimedia Commons.
